@@ -30,12 +30,12 @@
 
 > **"I build systems that solve real problems."**
 
-🎓 Computer Science Student  
-💻 Full Stack Developer  
-🤖 AI/ML Learner  
-📚 Practicing DSA for placements  
-🚀 Building real-world scalable projects  
-🎯 Goal: Software Engineer  
+- Computer Science Student  
+- Full Stack Developer  
+- AI/ML Learner  
+- Practicing DSA for placements  
+- Building real-world scalable projects  
+- Goal: Software Engineer  
 
 ---
 
@@ -44,7 +44,7 @@
 <div align="center">
 
 ### Languages & Frameworks
-<img src="https://skillicons.dev/icons?i=java,python,javascript,typescript,react,nodejs,express,nextjs,tailwind,tensorflow&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,python,javascript,react,nodejs,express,nextjs,tailwind&theme=dark" />
 
 <br><br>
 
@@ -57,10 +57,10 @@
 
 ## 🚀 Featured Work
 
-- 🏫 Campus Connect ERP System  
-- 🤖 AI + Automation Projects  
-- 🌐 Full Stack Web Apps  
-- 📊 Data Analysis Projects  
+- Campus Connect ERP System  
+- AI + Automation Projects  
+- Full Stack Web Apps  
+- Data Analysis Projects  
 
 ---
 
